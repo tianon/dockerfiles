@@ -4,6 +4,7 @@
   "tag": "v1.13.1",
   "version": "1.13.1",
   "sha256": {
+    "node_exporter-1.13.1.aix-ppc64.tar.gz": "260814c6599d67c8ab9d56a9fe9c5080ba86b6da14577cdbc83055ffab2b82e6",
     "node_exporter-1.13.1.darwin-amd64.tar.gz": "1357fc8860ac45263678965876dd2827ab5d0a60d7ba41f086cdf102387810f1",
     "node_exporter-1.13.1.darwin-arm64.tar.gz": "41e8a4bd89901f4da6d31780a126ee7e128c93de09346dcbd7baa4ae168b1f32",
     "node_exporter-1.13.1.linux-386.tar.gz": "e17aed2461c83e10b0e65c6168ba1bf969e0501036174a1143063c7c1120883a",
