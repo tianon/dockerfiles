@@ -29,15 +29,15 @@ ENV LANG C.UTF-8
 
 # https://www.plex.tv/downloads/#getdownload
 # https://plex.tv/api/downloads/1.json
-ENV PLEX_VERSION 1.43.5.11079-b3b13e506
+ENV PLEX_VERSION 1.43.6.11212-fa660d0cd
 
 RUN set -eux; \
 	dpkgArch="$(dpkg --print-architecture)"; \
 	case "$dpkgArch" in \
-		'i386') url='https://downloads.plex.tv/plex-media-server-new/1.43.5.11079-b3b13e506/debian/plexmediaserver_1.43.5.11079-b3b13e506_i386.deb'; sha1='ea6807e2716656c611c56570c31980d59d5987dc' ;; \
-		'amd64') url='https://downloads.plex.tv/plex-media-server-new/1.43.5.11079-b3b13e506/debian/plexmediaserver_1.43.5.11079-b3b13e506_amd64.deb'; sha1='a0a0b8fa92aeea65128af07b7c6cffc994ab8795' ;; \
-		'arm64') url='https://downloads.plex.tv/plex-media-server-new/1.43.5.11079-b3b13e506/debian/plexmediaserver_1.43.5.11079-b3b13e506_arm64.deb'; sha1='c41c4f502d9b02be26e924f30726843f9e1f114f' ;; \
-		'armhf') url='https://downloads.plex.tv/plex-media-server-new/1.43.5.11079-b3b13e506/debian/plexmediaserver_1.43.5.11079-b3b13e506_armhf.deb'; sha1='734c130bf810ac7f188fd416de7a190ec848c8b4' ;; \
+		'i386') url='https://downloads.plex.tv/plex-media-server-new/1.43.6.11212-fa660d0cd/debian/plexmediaserver_1.43.6.11212-fa660d0cd_i386.deb'; sha1='dcc4bf708acb9f288254e3af0b4921ea068d80bd' ;; \
+		'amd64') url='https://downloads.plex.tv/plex-media-server-new/1.43.6.11212-fa660d0cd/debian/plexmediaserver_1.43.6.11212-fa660d0cd_amd64.deb'; sha1='891a336b5c1c5ab6f44e1126667472c1404491d2' ;; \
+		'arm64') url='https://downloads.plex.tv/plex-media-server-new/1.43.6.11212-fa660d0cd/debian/plexmediaserver_1.43.6.11212-fa660d0cd_arm64.deb'; sha1='97b880b4b8a5056cdac2c283a20df61b96fab12f' ;; \
+		'armhf') url='https://downloads.plex.tv/plex-media-server-new/1.43.6.11212-fa660d0cd/debian/plexmediaserver_1.43.6.11212-fa660d0cd_armhf.deb'; sha1='de40efeb4f89690bfb4059c2ad62cdb6b6fb5012' ;; \
 		*) echo >&2 "error: unsupported architecture '$dpkgArch'"; exit 1 ;; \
 	esac; \
 	wget -O /tmp/plex.deb "$url" --progress=dot:giga; \
