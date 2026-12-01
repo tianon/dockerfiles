@@ -1,11 +1,11 @@
 {
-  "commit": "344590c7152e620f3b5369fc289e5d91caf9649d",
-  "ref": "refs/tags/v0.44.0",
-  "tag": "v0.44.0",
-  "version": "0.44.0",
+  "commit": "7674ae7b1550bb85c377c5d2981847c495c431e8",
+  "ref": "refs/tags/v0.45.0",
+  "tag": "v0.45.0",
+  "version": "0.45.0",
   "go": {
     "min": {
-      "version": "1.25"
+      "version": "1.26"
     },
     "max": {
       "version": "1.27"
