@@ -51,7 +51,7 @@ RUN set -eux; \
 	docker --version; \
 	ldd /usr/local/bin/docker || :
 
-ARG MOBY_GITCOMMIT=54a6e62680e752843e4211fdea7c92fee1b175e0
+ARG MOBY_GITCOMMIT=34c5d8283d383f4e9661ee409b43aba96b5ac1e2
 ENV MOBY_GITCOMMIT $MOBY_GITCOMMIT
 
 RUN set -eux; \
