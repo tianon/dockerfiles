@@ -33,7 +33,7 @@ ENV DOCKER_BUILDTAGS \
 
 WORKDIR /moby
 
-ARG CLI_GITCOMMIT=5a49f3bf73f2a36e83e52b4dcbc532307640eaee
+ARG CLI_GITCOMMIT=75cdb725f208b15e89ea28c7ae204a9c623f73ee
 ENV CLI_GITCOMMIT $CLI_GITCOMMIT
 
 RUN set -eux; \
@@ -51,7 +51,7 @@ RUN set -eux; \
 	docker --version; \
 	ldd /usr/local/bin/docker || :
 
-ARG MOBY_GITCOMMIT=399ae0dfedab215f98b61ef03c0bbaa3b48b6deb
+ARG MOBY_GITCOMMIT=da8c0e4b5d83ea1c801b9aa8dfcd419cb0142fbe
 ENV MOBY_GITCOMMIT $MOBY_GITCOMMIT
 
 RUN set -eux; \
