@@ -1,10 +1,10 @@
 {
-  "version": "da8c0e4b5d83ea1c801b9aa8dfcd419cb0142fbe",
+  "version": "085a70c10aaca615eb90a33c62066ee1b228236b",
   "go": {
     "version": "1.26.8"
   },
   "cli": {
-    "version": "beff9891633bad871292f4db217c4817d51458f8",
+    "version": "2261f64f723ca0e38caded393d0791218c474b49",
     "go": {
       "version": "1.26.0"
     }
