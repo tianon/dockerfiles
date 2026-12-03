@@ -19,7 +19,7 @@ RUN set -eux; \
 	fi
 
 # https://pkgs.tailscale.com/stable/#static
-ENV TAILSCALE_VERSION 1.104.7
+ENV TAILSCALE_VERSION 1.106.3
 
 RUN set -eux; \
 	dpkgArch="$(dpkg --print-architecture)"; \
