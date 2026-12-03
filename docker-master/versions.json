@@ -4,7 +4,7 @@
     "version": "1.26.8"
   },
   "cli": {
-    "version": "75cdb725f208b15e89ea28c7ae204a9c623f73ee",
+    "version": "beff9891633bad871292f4db217c4817d51458f8",
     "go": {
       "version": "1.26.0"
     }
