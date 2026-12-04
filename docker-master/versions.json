@@ -10,7 +10,7 @@
     }
   },
   "buildx": {
-    "version": "cbdc1255ef5d70755b56945b38fa808a7b1b9fad",
+    "version": "c50d72e5c7474323ce579173263956fafa6921de",
     "go": {
       "version": "1.26.8"
     }
