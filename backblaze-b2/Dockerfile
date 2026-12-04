@@ -4,7 +4,7 @@
 # PLEASE DO NOT EDIT IT DIRECTLY.
 #
 
-FROM python:3.14-alpine3.23
+FROM python:3.14-alpine3.24
 
 # https://pypi.org/project/b2/
 ENV BACKBLAZE_B2_VERSION 5.0.4

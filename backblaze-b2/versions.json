@@ -2,7 +2,7 @@
   "version": "5.0.4",
   "python": {
     "version": "3.14",
-    "from": "python:3.14-alpine3.23",
+    "from": "python:3.14-alpine3.24",
     "arches": [
       "amd64",
       "arm32v6",
