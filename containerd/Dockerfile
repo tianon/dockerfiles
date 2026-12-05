@@ -44,15 +44,15 @@ RUN set -eux; \
 	runc --version
 
 # https://github.com/containerd/containerd/releases
-ENV CONTAINERD_VERSION 2.4.2
+ENV CONTAINERD_VERSION 2.4.3
 RUN set -eux; \
 	dpkgArch="$(dpkg --print-architecture)"; \
 	case "$dpkgArch" in \
-		'amd64') url='https://github.com/containerd/containerd/releases/download/v2.4.2/containerd-2.4.2-linux-amd64.tar.gz'; sha256='35880c1dd4627e8ce56526bfabb39c144e83458ffdb197ce6f05d17d94d7d91e' ;; \
-		'arm64') url='https://github.com/containerd/containerd/releases/download/v2.4.2/containerd-2.4.2-linux-arm64.tar.gz'; sha256='fdfab81a86192ddb8165d72f116ec985485c9e12505e323c4f4579c48020f276' ;; \
-		'ppc64el') url='https://github.com/containerd/containerd/releases/download/v2.4.2/containerd-2.4.2-linux-ppc64le.tar.gz'; sha256='0b9dbbec5fae67a4fc989a4444d750b5bb298f1fd253218208e379aa7128cb99' ;; \
-		'riscv64') url='https://github.com/containerd/containerd/releases/download/v2.4.2/containerd-2.4.2-linux-riscv64.tar.gz'; sha256='1f4baca71f1576c6c27975964028597859da3a7a1c8427789bbc4c44418341f1' ;; \
-		's390x') url='https://github.com/containerd/containerd/releases/download/v2.4.2/containerd-2.4.2-linux-s390x.tar.gz'; sha256='0aa23d24ff93a10a01b8c9b48a83e13c1f9c97035cdd104da14f3ff5f2fe4b8a' ;; \
+		'amd64') url='https://github.com/containerd/containerd/releases/download/v2.4.3/containerd-2.4.3-linux-amd64.tar.gz'; sha256='6dd3ba14eaf09019fc38e75a37943f1465d042044587919e3423214775c46f3c' ;; \
+		'arm64') url='https://github.com/containerd/containerd/releases/download/v2.4.3/containerd-2.4.3-linux-arm64.tar.gz'; sha256='31c76b73c798aab4917ffd8664df0b97e9f378ad217b1edde81cc3bff1bcf19b' ;; \
+		'ppc64el') url='https://github.com/containerd/containerd/releases/download/v2.4.3/containerd-2.4.3-linux-ppc64le.tar.gz'; sha256='1b5e82f10afda28a27dd72e9e6ec0706f85ac4128067179ae5ddf62b001f3e26' ;; \
+		'riscv64') url='https://github.com/containerd/containerd/releases/download/v2.4.3/containerd-2.4.3-linux-riscv64.tar.gz'; sha256='e7cb547d8164095c4709bcd856e9e1aad824de7e2b29f0b9fce877d8edc34f3d' ;; \
+		's390x') url='https://github.com/containerd/containerd/releases/download/v2.4.3/containerd-2.4.3-linux-s390x.tar.gz'; sha256='96292dff1540d659553960076c10b9f3bd1aa550cf96641280c5ee3c98156bdd' ;; \
 		*) echo >&2 "error: unsupported architecture: '$dpkgArch'"; exit 1 ;; \
 	esac; \
 	wget -O containerd.tar.gz "$url" --progress=dot:giga; \
