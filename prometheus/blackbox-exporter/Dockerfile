@@ -12,7 +12,7 @@ WORKDIR /opt/blackbox-exporter
 ENV PATH /opt/blackbox-exporter:$PATH
 
 # https://github.com/prometheus/blackbox_exporter/releases
-ENV BLACKBOX_EXPORTER_VERSION 0.29.1
+ENV BLACKBOX_EXPORTER_VERSION 0.30.0
 
 RUN set -ex; \
 	\
@@ -31,20 +31,20 @@ RUN set -ex; \
 	\
 	filename="blackbox_exporter-${BLACKBOX_EXPORTER_VERSION}.linux-$promArch.tar.gz"; \
 	case "$filename" in \
-		'blackbox_exporter-0.29.1.linux-386.tar.gz') sha256='7858d88d41a6679e2bf3bfb711d59d91f717bab3532ded5b10a215848621a95e' ;; \
-		'blackbox_exporter-0.29.1.linux-amd64.tar.gz') sha256='b82b81839e6317e84fdd367f46d7ddd3b773fa09cbe2e3d5633a59171d741e76' ;; \
-		'blackbox_exporter-0.29.1.linux-arm64.tar.gz') sha256='c597b0d442c02c0f2c8f691cbc7784216c786fada28f300c7b914e1f94523834' ;; \
-		'blackbox_exporter-0.29.1.linux-armv5.tar.gz') sha256='d542dbb0af24f776d055e13c8d55b08d95ace45cf2068dfa54ccbd6905296411' ;; \
-		'blackbox_exporter-0.29.1.linux-armv6.tar.gz') sha256='e30d79f288f187880a3708382de49eb7f77070b063bbe35e5ada0553f08b0ff3' ;; \
-		'blackbox_exporter-0.29.1.linux-armv7.tar.gz') sha256='a19d2fc14f49a480dd2f083ac6a5f81da1ae23473db41e5e7c8773b786e22930' ;; \
-		'blackbox_exporter-0.29.1.linux-mips.tar.gz') sha256='662c4c3d0b981b86bcd80c632e30105639173974091d146c8b2afef5968b8fe9' ;; \
-		'blackbox_exporter-0.29.1.linux-mips64.tar.gz') sha256='4a1c1e45f4ebf628890fbc660f0675f40b1ddb122648a1df6c95aab8504c0d3e' ;; \
-		'blackbox_exporter-0.29.1.linux-mips64le.tar.gz') sha256='8d17ef807f13a1224e1a10c0e95098ef74c795990b2c9d9fc096e3cc7892a1be' ;; \
-		'blackbox_exporter-0.29.1.linux-mipsle.tar.gz') sha256='75ecb91f8a97bd3d85e56ce157f945e3299c8ddc48f0d45541289824093d80b8' ;; \
-		'blackbox_exporter-0.29.1.linux-ppc64.tar.gz') sha256='08e44283d9c5e04a3154c52616b22ee950c8a5972c898d5f872de186fb7bd755' ;; \
-		'blackbox_exporter-0.29.1.linux-ppc64le.tar.gz') sha256='2feeab191ce4af282a0e4d17bd648f58ac5cbd82f6e8c0d79f883116501b5246' ;; \
-		'blackbox_exporter-0.29.1.linux-riscv64.tar.gz') sha256='f05f4882e1eab07406132d17b7baa16ab52ab20c156b338e6bd2d2ea8f09c796' ;; \
-		'blackbox_exporter-0.29.1.linux-s390x.tar.gz') sha256='8e5ab6e580b2439d237a3e17b5e60be6c126cb1a478670731122f7325452efe0' ;; \
+		'blackbox_exporter-0.30.0.linux-386.tar.gz') sha256='b7d6c3b8ca97efdabaa7f2c2700cb1af8e3269bc648ab34c96f391344a2a9652' ;; \
+		'blackbox_exporter-0.30.0.linux-amd64.tar.gz') sha256='91a606bba48670aa51ec451180758c9ceaf64beacfc4fc7b717b74a25338845c' ;; \
+		'blackbox_exporter-0.30.0.linux-arm64.tar.gz') sha256='ce1ded666c258996aa6370aa30425206d1bac49ee8da9d3b93f80f21a60b2311' ;; \
+		'blackbox_exporter-0.30.0.linux-armv5.tar.gz') sha256='f68366f6eb8651e671449feab43e654b75cbf33be3e41e77d48d19d3902d251b' ;; \
+		'blackbox_exporter-0.30.0.linux-armv6.tar.gz') sha256='77c0ec7e216f33dfe30b3fb5235d031ca3719b84b6499d438538fd9a2791fb4b' ;; \
+		'blackbox_exporter-0.30.0.linux-armv7.tar.gz') sha256='0393bfae8003111ac956f6f0453b38073602ef55ce804dff9f7d4877ddfe85ce' ;; \
+		'blackbox_exporter-0.30.0.linux-mips.tar.gz') sha256='d0f5d8c253bbd71cb8b08fe684863cedca00e9bb2fdd26dbcf8b7b375cc9b370' ;; \
+		'blackbox_exporter-0.30.0.linux-mips64.tar.gz') sha256='7ff273c33d5dafe55e1cf4f4bd6f4dde3863aa1db01359138a6f01bf21e2ad9e' ;; \
+		'blackbox_exporter-0.30.0.linux-mips64le.tar.gz') sha256='40cfff1b5814a444cf9331d0fcc03bc37cf59687bf52596c09ac01441a94846a' ;; \
+		'blackbox_exporter-0.30.0.linux-mipsle.tar.gz') sha256='d834b606f2f66cf1a8098104a29e3952499ccbe36ce8aa550fd2c145c1458fee' ;; \
+		'blackbox_exporter-0.30.0.linux-ppc64.tar.gz') sha256='64f02699966bdedb357ef186b3ffe20d3a5b5c475e2b14ce8f0b24799f298373' ;; \
+		'blackbox_exporter-0.30.0.linux-ppc64le.tar.gz') sha256='f489bbea71c5439f7f3322d3160224a96abb3e87effc47654acd67cef16c6a50' ;; \
+		'blackbox_exporter-0.30.0.linux-riscv64.tar.gz') sha256='bd8079281fc153d160e00b1706de865ada329638b3928f3f2947ccbdfe8a9c00' ;; \
+		'blackbox_exporter-0.30.0.linux-s390x.tar.gz') sha256='7456d06f96b2e28826dc7a37c90f56ea5e7431f639b7c1d765668fa3278d78b9' ;; \
 		*) echo >&2 "error: unknown file: $filename"; exit 1 ;; \
 	esac; \
 	wget -O /tmp/blackbox-exporter.tar.gz "https://github.com/prometheus/blackbox_exporter/releases/download/v${BLACKBOX_EXPORTER_VERSION}/$filename"; \
