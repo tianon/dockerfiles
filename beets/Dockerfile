@@ -4,9 +4,9 @@
 # PLEASE DO NOT EDIT IT DIRECTLY.
 #
 
-FROM python:3.14-slim-trixie
+FROM python:3.15-slim-trixie
 
-ENV BEETS_VERSION 2.14.1
+ENV BEETS_VERSION 2.15.0
 
 RUN set -eux; \
 	pip install --no-cache-dir "beets == $BEETS_VERSION"; \
