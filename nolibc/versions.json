@@ -1,21 +1,21 @@
 {
   "linux": {
     "moniker": "stable",
-    "version": "7.3.7",
+    "version": "7.3.8",
     "iseol": false,
     "released": {
-      "timestamp": 1796039838,
-      "isodate": "2026-11-30"
+      "timestamp": 1796516664,
+      "isodate": "2026-12-06"
     },
-    "source": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.7.tar.xz",
-    "pgp": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.7.tar.sign",
+    "source": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.8.tar.xz",
+    "pgp": "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.8.tar.sign",
     "patch": {
-      "full": "https://cdn.kernel.org/pub/linux/kernel/v7.x/patch-7.3.7.xz",
-      "incremental": "https://cdn.kernel.org/pub/linux/kernel/v7.x/incr/patch-7.3.6-7.xz"
+      "full": "https://cdn.kernel.org/pub/linux/kernel/v7.x/patch-7.3.8.xz",
+      "incremental": "https://cdn.kernel.org/pub/linux/kernel/v7.x/incr/patch-7.3.7-8.xz"
     },
-    "changelog": "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.7",
-    "gitweb": "https://git.kernel.org/stable/h/v7.3.7",
-    "diffview": "https://git.kernel.org/stable/ds/v7.3.7/v7.3.6"
+    "changelog": "https://cdn.kernel.org/pub/linux/kernel/v7.x/ChangeLog-7.3.8",
+    "gitweb": "https://git.kernel.org/stable/h/v7.3.8",
+    "diffview": "https://git.kernel.org/stable/ds/v7.3.8/v7.3.7"
   },
   "arches": {
     "amd64": {
