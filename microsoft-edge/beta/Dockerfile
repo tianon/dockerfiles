@@ -50,7 +50,7 @@ RUN set -eux; \
 	} | tee /etc/default/microsoft-edge-beta
 
 # https://packages.microsoft.com/repos/edge/pool/main/m/microsoft-edge-beta/
-ENV EDGE_VERSION 159.0.4402.48-1
+ENV EDGE_VERSION 160.0.4443.8-1
 
 RUN set -eux; \
 	apt-get update; \
