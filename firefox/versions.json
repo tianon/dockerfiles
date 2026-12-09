@@ -1,6 +1,6 @@
 {
-  "filename": "pool/mozilla/firefox_161.0.1~build1_amd64_448e89c32778a8d345168fc5cffa82eb.deb",
-  "sha256": "b193fad8b919d8ae116a479bba3dc6012e3765d8ebd59b9b8f87a91b0543dfa5",
-  "url": "http://packages.mozilla.org/apt/pool/mozilla/firefox_161.0.1~build1_amd64_448e89c32778a8d345168fc5cffa82eb.deb",
-  "version": "161.0.1~build1"
+  "filename": "pool/mozilla/firefox_162.0~build1_amd64_55b2873fb74d71833a7dfb091e867d21.deb",
+  "sha256": "1f99aa573aaa082cfd5c6491e5aee5c67fce64378f46446164e96c0e9960b9ff",
+  "url": "http://packages.mozilla.org/apt/pool/mozilla/firefox_162.0~build1_amd64_55b2873fb74d71833a7dfb091e867d21.deb",
+  "version": "162.0~build1"
 }
