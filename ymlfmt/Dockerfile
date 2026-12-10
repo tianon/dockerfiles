@@ -4,7 +4,7 @@
 # PLEASE DO NOT EDIT IT DIRECTLY.
 #
 
-FROM python:3.14-alpine3.23
+FROM python:3.14-alpine3.24
 
 RUN set -eux; \
 	apk add --no-cache --virtual .build-deps gcc libc-dev; \
