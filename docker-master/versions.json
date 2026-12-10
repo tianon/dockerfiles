@@ -1,5 +1,5 @@
 {
-  "version": "a1af507b45bb75cba754b5b74d968dfa63b85715",
+  "version": "06fc1c95ad0baa0ed635ae9239d2a6d27c344ade",
   "go": {
     "version": "1.26.8"
   },
@@ -10,7 +10,7 @@
     }
   },
   "buildx": {
-    "version": "f040533b1b1ff3a38fc9c9db58e25d647ee07a0e",
+    "version": "58450923736ce09f57f52ad60f42e0e99e4f997a",
     "go": {
       "version": "1.26.11"
     }
