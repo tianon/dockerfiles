@@ -1,6 +1,6 @@
 {
-  "filename": "pool/jessie/main/s/slack-desktop/slack-desktop_4.53.292_amd64.deb",
-  "sha256": "c6316a7d15ebc17527a287f88aa27bed89869b15f32c5abe610475c134c910fd",
-  "url": "https://packagecloud.io/slacktechnologies/slack/debian/pool/jessie/main/s/slack-desktop/slack-desktop_4.53.292_amd64.deb",
-  "version": "4.53.292"
+  "filename": "pool/jessie/main/s/slack-desktop/slack-desktop_4.53.304_amd64.deb",
+  "sha256": "5a454a99a48f062bc54926a1e0316b5984846db43a0bb3c418d4427c5bf6d309",
+  "url": "https://packagecloud.io/slacktechnologies/slack/debian/pool/jessie/main/s/slack-desktop/slack-desktop_4.53.304_amd64.deb",
+  "version": "4.53.304"
 }
