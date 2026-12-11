@@ -12,7 +12,7 @@ WORKDIR /opt/prometheus
 ENV PATH /opt/prometheus:$PATH
 
 # https://github.com/prometheus/prometheus/releases
-ENV PROMETHEUS_VERSION 3.16.0
+ENV PROMETHEUS_VERSION 3.17.0
 
 RUN set -ex; \
 	\
@@ -31,20 +31,20 @@ RUN set -ex; \
 	\
 	filename="prometheus-${PROMETHEUS_VERSION}.linux-${promArch}.tar.gz"; \
 	case "$filename" in \
-		'prometheus-3.16.0.linux-386.tar.gz') sha256='a29f36b20697ac08916555e995c3fce54bedaa7e6771f88c50bc6a5f148136c6' ;; \
-		'prometheus-3.16.0.linux-amd64.tar.gz') sha256='68727009472a2c02e1ff7f062fd5b3e637285bffc8fc2d340c76fb449d6e0f34' ;; \
-		'prometheus-3.16.0.linux-arm64.tar.gz') sha256='fd8571b8162f4020232d886f17340bcf92e1722985ae3b4c1d096157826c0fbe' ;; \
-		'prometheus-3.16.0.linux-armv5.tar.gz') sha256='4af55e30e0761dfac0eb765ee1cf8ee010f3d502fe457ae99417778c9372119c' ;; \
-		'prometheus-3.16.0.linux-armv6.tar.gz') sha256='53611b47d0a21ab16d160245ce339fe34f518926aec190ed2c6e5f89ed16a22f' ;; \
-		'prometheus-3.16.0.linux-armv7.tar.gz') sha256='428cc25a679c2ba9d40197d11cfee78a88bfdb0eed71b2cd02307a8518bb4199' ;; \
-		'prometheus-3.16.0.linux-mips.tar.gz') sha256='f14c6911ef23b3188b68701e21e375babb5fb6a984b8a9ecef8feec013fddb8f' ;; \
-		'prometheus-3.16.0.linux-mips64.tar.gz') sha256='9077913fd8fce6a65d121f3b3fe3aceabfcfbc4460869a533ac9ddcf39f928a3' ;; \
-		'prometheus-3.16.0.linux-mips64le.tar.gz') sha256='b48f16310ce1502e3771f4f5de00425f96a47e043b836f820e4f7b7227048884' ;; \
-		'prometheus-3.16.0.linux-mipsle.tar.gz') sha256='2409237074ae8fc8c855594f67600a0e357cb0eec6f8c919ca8bb9e6425172c0' ;; \
-		'prometheus-3.16.0.linux-ppc64.tar.gz') sha256='1bf0b0066c229a77441d6ff0a5354012d8b4cb888e93a2ae4cd789df6879c72e' ;; \
-		'prometheus-3.16.0.linux-ppc64le.tar.gz') sha256='922e25fd73dd533f972d56b6bc32ca8161115afbbfa1a93b6576bfab9812a8cb' ;; \
-		'prometheus-3.16.0.linux-riscv64.tar.gz') sha256='b0fd535d2c85ffae27b03f0db39d8d3c17211810fc989f599ccf9bb15fc4d7bd' ;; \
-		'prometheus-3.16.0.linux-s390x.tar.gz') sha256='90123b0bf0b7b61e245ad2ac414a1adcac60de5603f09e9c5df6a759b51592d7' ;; \
+		'prometheus-3.17.0.linux-386.tar.gz') sha256='623cdf65c441a05f264796adbfa379fa6a70da75569c085976ef87381512aabf' ;; \
+		'prometheus-3.17.0.linux-amd64.tar.gz') sha256='9a73a05033c76ccec9dba2285eabdd897d347186908fa79417356f915fdb9427' ;; \
+		'prometheus-3.17.0.linux-arm64.tar.gz') sha256='149efa3659ecb9b656f49ed1c3f6527e5d069730a0f7f54e072afa8f2377ae04' ;; \
+		'prometheus-3.17.0.linux-armv5.tar.gz') sha256='0262bd17f31de2b36034ad0b257653ccdca8fd2314ae34925a7500b778c58c3a' ;; \
+		'prometheus-3.17.0.linux-armv6.tar.gz') sha256='9716c67355f6529aca84d110fa9c47e97657bc5901d5826fe77457fa709add87' ;; \
+		'prometheus-3.17.0.linux-armv7.tar.gz') sha256='36b49e63dd656bd6fb0490983f2ee5a6944a1e52abcf35e405a8cd6271bbe121' ;; \
+		'prometheus-3.17.0.linux-mips.tar.gz') sha256='7552293854b755586b893663b662a0dc49543223a0d65dd5daec0626d5e7b0e5' ;; \
+		'prometheus-3.17.0.linux-mips64.tar.gz') sha256='46bf2483bcd1904d3f9fd90afe9ce279759a88b193620c3ff4c15071a8cf4145' ;; \
+		'prometheus-3.17.0.linux-mips64le.tar.gz') sha256='3e7bf05095688f5ea95573641ca70abcd9f3882ee9a8007830bc8d48afb823e0' ;; \
+		'prometheus-3.17.0.linux-mipsle.tar.gz') sha256='bbd4d400311903a482dc2f3b9db990ca12ab92d0d0c7429edb5cfc2a9c654521' ;; \
+		'prometheus-3.17.0.linux-ppc64.tar.gz') sha256='3dac8b46833d03bee4c2fd4e23b506c7c26e72afc4ba0272d8c7d820cc4da066' ;; \
+		'prometheus-3.17.0.linux-ppc64le.tar.gz') sha256='06cc8c69ce4aabd5616cab1f62fe1c5966331b664bc980e80596d6093f4ec8ed' ;; \
+		'prometheus-3.17.0.linux-riscv64.tar.gz') sha256='a19004dc4ee9c22f5df3a530fcbc57caadc46f6e1273ee54cc4887e207a52aad' ;; \
+		'prometheus-3.17.0.linux-s390x.tar.gz') sha256='793e17b679b34555a0cec2d89124c783fa71622c28a98e04e107f318e31535e9' ;; \
 		*) echo >&2 "error: unknown file: $filename"; exit 1 ;; \
 	esac; \
 	wget -O /tmp/prom.tar.gz "https://github.com/prometheus/prometheus/releases/download/v${PROMETHEUS_VERSION}/$filename"; \
