@@ -51,7 +51,7 @@ RUN set -eux; \
 	docker --version; \
 	ldd /usr/local/bin/docker || :
 
-ARG MOBY_GITCOMMIT=06fc1c95ad0baa0ed635ae9239d2a6d27c344ade
+ARG MOBY_GITCOMMIT=9dffb89638cd5ef82103cfe25926d0d7d2141f3c
 ENV MOBY_GITCOMMIT $MOBY_GITCOMMIT
 
 RUN set -eux; \
@@ -98,7 +98,7 @@ RUN set -eux; \
 
 FROM golang:1.26-trixie AS buildx
 
-ARG BUILDX_GITCOMMIT=58450923736ce09f57f52ad60f42e0e99e4f997a
+ARG BUILDX_GITCOMMIT=d167fff13247c5b61a9e4c78c47af5a60aeb237d
 ENV BUILDX_GITCOMMIT $BUILDX_GITCOMMIT
 
 RUN set -eux; \
