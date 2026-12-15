@@ -7,16 +7,16 @@
 FROM alpine:3.25
 
 # https://www.speedtest.net/apps/cli#download
-ENV SPEEDTEST_VERSION 1.2.0
+ENV SPEEDTEST_VERSION 1.3.0
 
 RUN set -eux; \
 	apkArch="$(apk --print-arch)"; \
 	case "$apkArch" in \
-		'x86') url='https://install.speedtest.net/app/cli/ookla-speedtest-1.2.0-linux-i386.tgz' ;; \
-		'x86_64') url='https://install.speedtest.net/app/cli/ookla-speedtest-1.2.0-linux-x86_64.tgz' ;; \
-		'armhf') url='https://install.speedtest.net/app/cli/ookla-speedtest-1.2.0-linux-armhf.tgz' ;; \
-		'armv7') url='https://install.speedtest.net/app/cli/ookla-speedtest-1.2.0-linux-armhf.tgz' ;; \
-		'aarch64') url='https://install.speedtest.net/app/cli/ookla-speedtest-1.2.0-linux-aarch64.tgz' ;; \
+		'x86') url='https://install.speedtest.net/app/cli/ookla-speedtest-1.3.0-linux-i386.tgz' ;; \
+		'x86_64') url='https://install.speedtest.net/app/cli/ookla-speedtest-1.3.0-linux-x86_64.tgz' ;; \
+		'armhf') url='https://install.speedtest.net/app/cli/ookla-speedtest-1.3.0-linux-armhf.tgz' ;; \
+		'armv7') url='https://install.speedtest.net/app/cli/ookla-speedtest-1.3.0-linux-armhf.tgz' ;; \
+		'aarch64') url='https://install.speedtest.net/app/cli/ookla-speedtest-1.3.0-linux-aarch64.tgz' ;; \
 		*) echo >&2 "error: unknown/unsupported architecture: '$apkArch' (see https://www.speedtest.net/apps/cli#download)"; exit 1 ;; \
 	esac; \
 	wget -O speedtest.tgz "$url"; \
