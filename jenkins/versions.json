@@ -4,10 +4,10 @@
     "lts"
   ],
   "weekly": {
-    "filename": "binary/jenkins_2.594_all.deb",
-    "sha256": "c3a032fae958455454fcf3d1d4da1a01f52840cd117d978a7fb503a07da788db",
-    "url": "https://pkg.jenkins.io/debian/binary/jenkins_2.594_all.deb",
-    "version": "2.594",
+    "filename": "binary/jenkins_2.595_all.deb",
+    "sha256": "68a71fa996951d49817e5754ccf4da9471c95fce981a834109bbe60407a0d13a",
+    "url": "https://pkg.jenkins.io/debian/binary/jenkins_2.595_all.deb",
+    "version": "2.595",
     "repo": "https://pkg.jenkins.io/debian"
   },
   "lts": {
