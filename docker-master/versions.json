@@ -4,13 +4,13 @@
     "version": "1.26.8"
   },
   "cli": {
-    "version": "40ad3ddcfbb19d9f539653b014bfc29a0f76f367",
+    "version": "d5f951c1cc4a3dbb219d33f26a78186b72cb2ac2",
     "go": {
       "version": "1.26.0"
     }
   },
   "buildx": {
-    "version": "9ac625460378a9311b6a38048dfcce39c223139a",
+    "version": "6541fb44265a544962ab93584fc446b89cbbe285",
     "go": {
       "version": "1.26.11"
     }
