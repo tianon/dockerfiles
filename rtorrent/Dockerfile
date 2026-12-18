@@ -17,9 +17,9 @@ RUN set -eux; \
 	useradd --uid 1000 --gid user --create-home user
 
 # https://github.com/rakshasa/rtorrent/releases
-ENV RTORRENT_VERSION 0.16.29
-ENV LIBTORRENT_SHA256 6e920be2d548d1b4a57221566d7297c656812f1ffade38f0e633d05a3fc12583
-ENV RTORRENT_SHA256 baaa11030634bae737659f0ba55b62cba19e9cb3da48654b45eb295e14ea5d51
+ENV RTORRENT_VERSION 0.16.30
+ENV LIBTORRENT_SHA256 291c346da160b84a0ab9c31e0accf33f91f289241b848c72f71d5ac0fafce849
+ENV RTORRENT_SHA256 26223bba538b55247bc8110c0e3a14db19534b5209024586bcae033dadeeb6fc
 
 RUN set -eux; \
 	savedAptMark="$(apt-mark showmanual)"; \
