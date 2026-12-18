@@ -24,17 +24,17 @@ RUN set -eux; \
 	chmod +x /usr/local/bin/dind
 
 # https://github.com/opencontainers/runc/releases
-ENV RUNC_VERSION 1.6.0
+ENV RUNC_VERSION 1.6.1
 RUN set -eux; \
 	dpkgArch="$(dpkg --print-architecture)"; \
 	case "$dpkgArch" in \
-		'amd64') url='https://github.com/opencontainers/runc/releases/download/v1.6.0/runc.amd64'; sha256='84da88622bbfa6dcccf52262ef52e81847ff5831190be71fdc7db1358bd199a4' ;; \
-		'i386') url='https://github.com/opencontainers/runc/releases/download/v1.6.0/runc.386'; sha256='fc5c34d45cfd2a4c99a32df97fa92372daa8e1f27d92b00f8d701f782fe1ed08' ;; \
-		'arm64') url='https://github.com/opencontainers/runc/releases/download/v1.6.0/runc.arm64'; sha256='604f08e0fabd63a58853210cee48f1edd16aa79bbef15a1a7d8f07f9f4fe2f72' ;; \
-		'armhf') url='https://github.com/opencontainers/runc/releases/download/v1.6.0/runc.armhf'; sha256='f82205ac1fa0a88341baa9e86b105ce1232c6a06b6f16ab5cb73566f177ab8a1' ;; \
-		'ppc64el') url='https://github.com/opencontainers/runc/releases/download/v1.6.0/runc.ppc64le'; sha256='4f4ca507af208315af0ea1180d752b24af6e6b74e6429006987970e94ee055c7' ;; \
-		'riscv64') url='https://github.com/opencontainers/runc/releases/download/v1.6.0/runc.riscv64'; sha256='24a4e96a80d3bf679236a80d3898224e8b73db828979832176b7edb3262cc723' ;; \
-		's390x') url='https://github.com/opencontainers/runc/releases/download/v1.6.0/runc.s390x'; sha256='70bad19499c4015cfc9525a81d43b159c63698485fdb37ce4378a6ca22d40b1f' ;; \
+		'amd64') url='https://github.com/opencontainers/runc/releases/download/v1.6.1/runc.amd64'; sha256='6365b6142b042ad76e8bee7e9d2e55713f6ff67e7a764590257fc70b1a63fac8' ;; \
+		'i386') url='https://github.com/opencontainers/runc/releases/download/v1.6.1/runc.386'; sha256='6fe276dcfb4941960678b8115c3e072a59dd31e3142ccb371cc90acda73cbe6e' ;; \
+		'arm64') url='https://github.com/opencontainers/runc/releases/download/v1.6.1/runc.arm64'; sha256='ee5749fa3e7478e8579c4c74db8d83f1a3636ce89f9527a83b573b468ab6eca5' ;; \
+		'armhf') url='https://github.com/opencontainers/runc/releases/download/v1.6.1/runc.armhf'; sha256='0d422babc8d36911f6378fb9cefb4252ad3b47ea35970068e8221b415218bf67' ;; \
+		'ppc64el') url='https://github.com/opencontainers/runc/releases/download/v1.6.1/runc.ppc64le'; sha256='d4a34f598642377d2f146535d65314d2bfabe14e911c791e6d8357d4ae6f1f84' ;; \
+		'riscv64') url='https://github.com/opencontainers/runc/releases/download/v1.6.1/runc.riscv64'; sha256='35e5d4b1537332c90a4598e5c562f80cfaed7a7a50d8436e314ccc94b84420ca' ;; \
+		's390x') url='https://github.com/opencontainers/runc/releases/download/v1.6.1/runc.s390x'; sha256='901a4bcb6d12108075a2186ed5a5fa3bd3257bb92ed4fafa515ea435db65f839' ;; \
 		*) echo >&2 "error: unsupported architecture: '$dpkgArch'"; exit 1 ;; \
 	esac; \
 # TODO $url.asc (see https://github.com/opencontainers/runc/releases)
