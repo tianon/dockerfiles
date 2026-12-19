@@ -1,10 +1,10 @@
 {
-  "commit": "d6161bc56fab64dd2a6e4e0a39bf9fa2741c9227",
-  "ref": "refs/tags/v0.16.29",
-  "tag": "v0.16.29",
-  "version": "0.16.29",
+  "commit": "b0f804576fbcebeae9c90dbf69a1a8becd80aa07",
+  "ref": "refs/tags/v0.16.30",
+  "tag": "v0.16.30",
+  "version": "0.16.30",
   "components": {
-    "libtorrent": "6e920be2d548d1b4a57221566d7297c656812f1ffade38f0e633d05a3fc12583",
-    "rtorrent": "baaa11030634bae737659f0ba55b62cba19e9cb3da48654b45eb295e14ea5d51"
+    "libtorrent": "291c346da160b84a0ab9c31e0accf33f91f289241b848c72f71d5ac0fafce849",
+    "rtorrent": "26223bba538b55247bc8110c0e3a14db19534b5209024586bcae033dadeeb6fc"
   }
 }
