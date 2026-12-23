@@ -1,16 +1,16 @@
 {
-  "version": "18a6432a075d01966729f532acbc4094708224fd",
+  "version": "41214ad041d8443cdd82ffd6cfc024a4763ea1f8",
   "go": {
     "version": "1.26.8"
   },
   "cli": {
-    "version": "6dd1c94c78f06175e90493264043c5216dd6217d",
+    "version": "b477438db2f0e4f7a3e81f9507cac7dcd41e8df7",
     "go": {
       "version": "1.26.0"
     }
   },
   "buildx": {
-    "version": "bdb3125c9ee74eafbd302343da6ccbc882d372ee",
+    "version": "3de515a37430d51ae2c7f444071ec45cd3df2083",
     "go": {
       "version": "1.26.11"
     }
