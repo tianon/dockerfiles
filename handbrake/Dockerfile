@@ -22,6 +22,7 @@ RUN set -eux; \
 		automake \
 		autopoint \
 		binutils \
+		clang \
 		cmake \
 		desktop-file-utils \
 		g++ \
@@ -84,6 +85,7 @@ RUN set -eux; \
 		--build build \
 		--enable-fdk-aac \
 		--enable-numa \
+		--enable-nvdec \
 		--enable-nvenc \
 		--enable-qsv \
 		--enable-vce \
