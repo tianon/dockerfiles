@@ -6,8 +6,20 @@
 
 FROM debian:trixie-slim
 
+# VA-API and QSV drivers (loaded at runtime, so the "ldd" scan below would not find them)
+RUN set -eux; \
+	apt-get update; \
+	apt-get install -y --no-install-recommends \
+# Intel
+		intel-media-va-driver \
+		libmfx-gen1.2 \
+# AMD
+		mesa-va-drivers \
+	; \
+	apt-get dist-clean
+
 # https://github.com/HandBrake/HandBrake/releases
-ENV HANDBRAKE_VERSION 1.11.2
+ENV HANDBRAKE_VERSION 1.12.0
 
 RUN set -eux; \
 	savedAptMark="$(apt-mark showmanual)"; \
@@ -22,6 +34,7 @@ RUN set -eux; \
 		automake \
 		autopoint \
 		binutils \
+		clang \
 		cmake \
 		desktop-file-utils \
 		g++ \
@@ -83,9 +96,14 @@ RUN set -eux; \
 # TODO --arch [MODE]         select architecture mode: x86_64
 		--build build \
 		--enable-fdk-aac \
+		--enable-gtk \
+# trixie's "cargo-c" generates an empty header for libdovi (its "cbindgen" predates "#[unsafe(no_mangle)]")
+		--disable-libdovi \
 		--enable-numa \
+		--enable-nvdec \
 		--enable-nvenc \
 		--enable-qsv \
+		--enable-vaapi \
 		--enable-vce \
 		--enable-x265 \
 	; \
