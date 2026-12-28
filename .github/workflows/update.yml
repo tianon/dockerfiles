@@ -23,7 +23,7 @@ jobs:
     outputs:
       strategy: ${{ steps.generate-jobs.outputs.strategy }}
     steps:
-      - uses: tianon/actions/checkout/composite@64e41cf7037bd50d75e40a6f9f54aa5d07fb59ca # HEAD
+      - uses: tianon/actions/checkout/composite@124e79eb94aa74f9e8ab1c10393948824b5b8b4e # HEAD
       - id: generate-jobs
         name: Generate Jobs
         run: |
@@ -57,7 +57,7 @@ jobs:
       dir: ${{ matrix.dir }}
       branch: update/${{ matrix.dir }}
     steps:
-      - uses: tianon/actions/checkout@64e41cf7037bd50d75e40a6f9f54aa5d07fb59ca # HEAD
+      - uses: tianon/actions/checkout@124e79eb94aa74f9e8ab1c10393948824b5b8b4e # HEAD
         with:
           fetch-depth: 0
           persist-credentials: true
@@ -121,7 +121,7 @@ jobs:
     env:
       branch: 'update-versions'
     steps:
-      - uses: tianon/actions/checkout@64e41cf7037bd50d75e40a6f9f54aa5d07fb59ca # HEAD
+      - uses: tianon/actions/checkout@124e79eb94aa74f9e8ab1c10393948824b5b8b4e # HEAD
         with:
           fetch-depth: 0
           persist-credentials: true

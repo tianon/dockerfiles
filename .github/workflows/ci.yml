@@ -30,7 +30,7 @@ jobs:
     outputs:
       strategy: ${{ steps.generate-jobs.outputs.strategy }}
     steps:
-      - uses: tianon/actions/checkout/composite@64e41cf7037bd50d75e40a6f9f54aa5d07fb59ca # HEAD
+      - uses: tianon/actions/checkout/composite@124e79eb94aa74f9e8ab1c10393948824b5b8b4e # HEAD
       - uses: tianon/bashbrew@tianon
       - id: generate-jobs
         name: Generate Jobs
@@ -48,8 +48,8 @@ jobs:
     name: ${{ matrix.name }}
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: tianon/actions/checkout/composite@64e41cf7037bd50d75e40a6f9f54aa5d07fb59ca # HEAD
-      - uses: tianon/actions/docker-please@64e41cf7037bd50d75e40a6f9f54aa5d07fb59ca # HEAD
+      - uses: tianon/actions/checkout/composite@124e79eb94aa74f9e8ab1c10393948824b5b8b4e # HEAD
+      - uses: tianon/actions/docker-please@124e79eb94aa74f9e8ab1c10393948824b5b8b4e # HEAD
       # TODO something clever with https://github.com/marketplace/actions/changed-files
       - name: Prepare Environment
         run: ${{ matrix.runs.prepare }}
