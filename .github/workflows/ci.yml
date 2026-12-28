@@ -51,6 +51,7 @@ jobs:
       - uses: tianon/actions/checkout/composite@124e79eb94aa74f9e8ab1c10393948824b5b8b4e # HEAD
       - uses: tianon/actions/docker-please@124e79eb94aa74f9e8ab1c10393948824b5b8b4e # HEAD
       # TODO something clever with https://github.com/marketplace/actions/changed-files
+      - uses: tianon/debian-moby-action@HEAD
       - name: Prepare Environment
         run: ${{ matrix.runs.prepare }}
       - name: Pull Dependencies
