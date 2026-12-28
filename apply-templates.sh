@@ -8,7 +8,7 @@ if [ -n "${BASHBREW_SCRIPTS:-}" ]; then
 elif [ "$BASH_SOURCE" -nt "$jqt" ]; then
 	# https://github.com/docker-library/bashbrew/blob/master/scripts/jq-template.awk
 	jqtNew="$jqt.new.$$" # using a (unique) ".new" file so this is safe to run concurrently
-	wget -qO "$jqtNew" 'https://github.com/docker-library/bashbrew/raw/1da7341a79651d28fbcc3d14b9176593c4231942/scripts/jq-template.awk'
+	wget -nv -O "$jqtNew" 'https://github.com/docker-library/bashbrew/raw/1da7341a79651d28fbcc3d14b9176593c4231942/scripts/jq-template.awk'
 	mv -f "$jqtNew" "$jqt"
 fi
 jqt="$(readlink -ve "$jqt")"

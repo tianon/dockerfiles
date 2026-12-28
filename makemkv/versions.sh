@@ -24,4 +24,14 @@ export version
 
 echo >&2 "makemkv: $version"
 
+# the download page can name a version whose files are not there, so make sure of everything the Dockerfile downloads
+for file in "makemkv-sha-$version.txt" "makemkv-oss-$version.tar.gz" "makemkv-bin-$version.tar.gz"; do
+	url="https://www.makemkv.com/download/$file"
+	# (a "HEAD" request, which "curl" retries when the failure is transient and "wget --spider" does not)
+	if ! curl -fsSLI --retry 5 -o /dev/null "$url"; then
+		echo >&2 "error: makemkv $version: failed to check $url"
+		exit 1
+	fi
+done
+
 jq -nS '{ version: env.version }' > versions.json
