@@ -1,6 +1,6 @@
 {
-  "filename": "pool/main/m/microsoft-edge-dev/microsoft-edge-dev_161.0.4465.0-1_amd64.deb",
-  "sha256": "c769093b19c806910fd3688e271c7a755a8c320c9dfc3b266af0ee2a261ecc45",
-  "url": "https://packages.microsoft.com/repos/edge/pool/main/m/microsoft-edge-dev/microsoft-edge-dev_161.0.4465.0-1_amd64.deb",
-  "version": "161.0.4465.0-1"
+  "filename": "pool/main/m/microsoft-edge-dev/microsoft-edge-dev_161.0.4469.28-1_amd64.deb",
+  "sha256": "8f1d2d62ef0cdf15c05a77a539c0a770d50f83a8b603564ff282ce2a98701d31",
+  "url": "https://packages.microsoft.com/repos/edge/pool/main/m/microsoft-edge-dev/microsoft-edge-dev_161.0.4469.28-1_amd64.deb",
+  "version": "161.0.4469.28-1"
 }
